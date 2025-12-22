@@ -52,6 +52,52 @@
 
   $stdScore = ($score >= 60) ? "Passed" :  "Failed";
   echo "The student that scored ".$score." is: ". $stdScore;
+
+  echo "<br>";
+  
+  // Using in_array to test arrays
+  $city = array("Berlin", "Munich");
+
+// Check if "Berlin" exists inside the array
+$cityNames = (in_array("Berlin", $city)) ? "Yes" : "No";
+
+echo "Is the city part of our plan to visit? : " . $cityNames;
+
+  //To check if Berlin is the array, you must use, in_array("Berlin", $city)
+
+echo "<br>";
+echo "<br>";
+  //? Dynamic PHP Checker
+
+  $cityList = array("Berlin", "Munich", "Hamburg", "Stuttgart");
+
+// The city you want to check
+$checkCity = "Hamburg";
+
+$result = (in_array($checkCity, $cityList)) ? "Yes, $checkCity is in the plan." 
+                                            : "No, $checkCity is not in the plan.";
+
+echo $result;
+
+/**
+ ** $checkCity = "Hamburg";
+to any city name you want to test (e.g., "Cologne", "Berlin").
+
+in_array() searches inside the array and returns true or false.
+
+The ternary operator generates the response.
+
+ Example Outputs
+If $checkCity = "Berlin"
+➡️ Yes, Berlin is in the plan.
+
+If $checkCity = "Cologne"
+➡️ No, Cologne is not in the plan.
+ * 
+ * 
+ * */
+
+  
   
   ?>
 
